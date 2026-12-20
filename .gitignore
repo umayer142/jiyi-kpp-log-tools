@@ -1,0 +1,23 @@
+# Never commit real flight logs — they contain GPS coordinates and the FC serial.
+*.bin
+newLogFile/
+C_newLogFile/
+
+# Decoded output
+*.csv
+!samples/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
